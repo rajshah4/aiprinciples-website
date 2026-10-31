@@ -27,6 +27,8 @@ The first pass through the loop happens before you build. The tool is GOATS: Goa
 - **Trade-offs.** How do the alternatives compare on the dimensions that actually matter (latency, interpretability, cost, downstream workflow). Good projects stop and argue here. The arguments are cheaper than the wrong build.
 - **Signals.** How will the team know if the project is working, failing, or drifting after launch? The signals are the dashboard, not the eval table. They are also what tells you when to run the loop again.
 
+Use the [free AI problem-framing worksheet](/resources/ai-framing-worksheet) to write down the problem, approach, and evidence for your own project. The guide includes all eight questions, a copyable template, and a completed support-policy example.
+
 ## 2. Diagnose
 
 The second stage starts the day the project ships. Some of the signals from step five are noise. Some say the frame is breaking. Diagnostics is the work of telling which is which.

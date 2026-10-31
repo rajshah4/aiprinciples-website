@@ -13,7 +13,7 @@ description: "Frame AI projects, diagnose what breaks, and decide when to persis
     <h1>Your agent can build anything. <em>Is it building the right thing?</em></h1>
     <p class="af-hero__lede">With a coding agent, the first version takes an afternoon. The agent won't tell you whether you picked the right problem, whether your evals measure anything the business cares about, or when to stop tuning and change the plan. Those questions decide whether a project reaches production. I learned them across more than a hundred AI use cases, and this book is the method.</p>
     <div class="af-btn-row">
-      <a class="af-btn af-btn--primary" href="/resources#the-ai-framing-worksheet">Start with the worksheet</a>
+      <a class="af-btn af-btn--primary" href="/resources/ai-framing-worksheet">Start with the worksheet</a>
       <a class="af-btn af-btn--ghost" href="/book">About the book</a>
     </div>
     <div class="af-fineprint"><a href="https://github.com/rajshah4/ai-framing-skills/releases/download/book-2026-10/ai-problem-framing-book.pdf">Download the book</a> · Free under CC BY-NC 4.0</div>
@@ -86,7 +86,7 @@ description: "Frame AI projects, diagnose what breaks, and decide when to persis
 
 <section class="af-section">
   <div class="af-section__head">
-    <div class="af-eyebrow">Tools</div>
+    <div class="af-eyebrow">Free worksheets</div>
     <h2>Print these for your next kickoff</h2>
     <p>Short, printable versions of the method. No email wall.</p>
   </div>
@@ -116,6 +116,7 @@ description: "Frame AI projects, diagnose what breaks, and decide when to persis
       <div class="af-shelf-item__tag">PDF · 2 pages</div>
     </a>
   </div>
+  <p><a class="af-more" href="/resources/ai-framing-worksheet">Use the AI problem-framing worksheet online, with a completed example →</a></p>
   <div class="af-skills-strip">
     <div>
       <h3>Run the method on your own project</h3>

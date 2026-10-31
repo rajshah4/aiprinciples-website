@@ -3,9 +3,13 @@ title: "AI Framing Worksheets, Checklists, and Skills"
 description: "Free worksheets, diagnostic checklists, cheat sheets, and AI skills for framing projects and diagnosing ML, GenAI, and agent systems."
 ---
 
-# Tools
+<span id="tools"></span>
+
+# Free AI Problem-Framing Worksheets and Templates
 
 Everything here is free, with no email wall. Print the PDFs and bring them to your next kickoff, or run the skills on your project directly.
+
+Start with the [AI Framing Worksheet guide and completed example](/resources/ai-framing-worksheet). Read the questions online, copy them into your project notes, or download the one-page PDF below.
 
 ## The book
 

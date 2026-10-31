@@ -62,7 +62,7 @@ export default defineConfig({
     nav: [
       { text: "Book", link: "/book" },
       { text: "Method", link: "/framework" },
-      { text: "Tools", link: "/resources" },
+      { text: "Free worksheets", link: "/resources" },
       { text: "Talks", link: "/talks" },
       {
         text: "Work with me",

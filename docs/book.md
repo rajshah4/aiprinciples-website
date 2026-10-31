@@ -38,6 +38,8 @@ The book is in two parts. Everyone reads Part 1, the method, in order. Part 2 is
 | Part 2 | **Diagnostics in Depth** | General diagnostics first, then ML, GenAI and RAG, and agent sections. |
 | Appendix | **The four artifacts** | The Framing Brief, GOATS One-Pager, Diagnostic Readout, and Decision Memo, each filled in for the project the chapters follow. |
 
+Apply Chapter 2 to your own project with the [free AI Framing Worksheet and completed example](/resources/ai-framing-worksheet). Its eight questions turn the framing decisions into a short brief you can discuss with the person who owns the outcome.
+
 <figure class="sketch">
   <img src="/images/sketches/first-principles-map.jpg" alt="The first principles map from Chapter 1: five stations from the cost of bad framing, through slowing down, the room, and going to the work, to judgment." loading="lazy">
   <figcaption>Every chapter opens with a map like this one, from Chapter 1.</figcaption>

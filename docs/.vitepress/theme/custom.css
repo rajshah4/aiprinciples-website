@@ -761,3 +761,9 @@ body {
     font-size: 2.1rem;
   }
 }
+
+/* Keep the copyable worksheet readable without horizontal scrolling on phones. */
+.vp-doc .af-worksheet-template pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
