@@ -48,10 +48,10 @@ Start with the [AI Framing Worksheet guide and completed example](/resources/ai-
 
 [frame-use-case and diagnose-use-case](/skills) run the method on your own project inside Claude Code, Cursor, or any tool that supports Agent Skills. They're built to argue with you, and the diagnosis skill is allowed to recommend stopping. MIT licensed on [GitHub](https://github.com/rajshah4/ai-framing-skills).
 
-## Talks
+## Video lessons and talks
 
-Three short talks cover the whole arc, plus longer talks on the GOATS Loop and FlashAttention. [Watch the talks →](/talks)
+Four free lessons cover mindset, the GOATS Loop, diagnosis, and the decision point. Each has chapters and runs from 36 to 68 minutes. [Watch the lessons and talks →](/talks)
 
 ## In the cohort
 
-The four-week [Maven cohort](/course) goes further than the public material: live sessions on your own project, recorded lessons, the alternatives catalog and worked examples that aren't in the book, a database of more than 200 AI case studies with framing analysis, and office hours.
+The four-week [Maven cohort](/course) adds live sessions on your own project, the alternatives catalog and worked examples that aren't in the book, a database of more than 200 AI case studies with framing analysis, and office hours.

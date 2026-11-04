@@ -1,13 +1,27 @@
 ---
 title: "AI Problem Framing Talks and Videos"
-description: "Watch free talks by Rajiv Shah on framing AI projects, diagnosing the gap between evals and outcomes, and pressure-testing ideas with AI skills."
+description: "Watch four free AI Problem Framing lessons with Rajiv Shah: mindset, the GOATS Loop, diagnosis, and deciding when to tune, pivot, or stop."
 ---
 
-# Talks
+<script setup>
+import LessonVideos from './.vitepress/theme/components/LessonVideos.vue'
+</script>
+
+# Lessons and talks
 
 All free on YouTube.
 
-## AI Problem Framing series
+## AI Problem Framing: four free lessons
+
+Start with the mindset, frame a project with the GOATS Loop, diagnose a running system, and decide what to do next. The four lessons run just over three hours. Each video has chapters so you can return to a specific technique.
+
+<LessonVideos />
+
+[Watch the series in order on YouTube →](https://www.youtube.com/playlist?list=PLfqKKLgZ_dyA)
+
+Follow along with the [free companion book](/book) and [worksheets](/resources). The recordings come from the August 2026 cohort; references to live sessions describe that course.
+
+## Shorter talks on AI problem framing
 
 Three talks that cover the full arc: frame the project before you build, diagnose what the evals actually mean, and pressure-test an idea when a chatbot is too eager to agree.
 

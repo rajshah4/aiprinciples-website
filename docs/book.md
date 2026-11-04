@@ -25,6 +25,10 @@ description: "Download Rajiv Shah's free book on framing AI projects, diagnosing
   </div>
 </div>
 
+## Watch alongside the book
+
+The [four free video lessons](/talks#ai-problem-framing-four-free-lessons) cover the same sequence as the first four chapters: mindset, the GOATS Loop, diagnosis, and the decision point. Watch the [series on YouTube](https://www.youtube.com/playlist?list=PLfqKKLgZ_dyA) and use the [worksheets](/resources) to work through your own project.
+
 ## What's inside
 
 The book is in two parts. Everyone reads Part 1, the method, in order. Part 2 is a reference you dip into for your kind of system: an ML practitioner can go straight to ML diagnostics and an agent builder to trajectories.

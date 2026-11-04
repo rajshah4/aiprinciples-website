@@ -5,6 +5,10 @@ title: "AI Problem Framing"
 description: "Frame AI projects, diagnose what breaks, and decide when to persist, pivot, or stop. Explore Rajiv Shah's method, worksheets, and free book."
 ---
 
+<script setup>
+import LessonVideos from './.vitepress/theme/components/LessonVideos.vue'
+</script>
+
 <div class="af-home">
 
 <section class="af-hero">
@@ -128,28 +132,15 @@ description: "Frame AI projects, diagnose what breaks, and decide when to persis
 
 <section class="af-section">
   <div class="af-section__head">
-    <div class="af-eyebrow">Talks</div>
-    <h2>Watch it before you read it</h2>
-    <p>Three short talks that cover the whole arc, from the framing questions to what your evals are missing.</p>
+    <div class="af-eyebrow">Free video lessons</div>
+    <h2>Watch the method, from framing to decision</h2>
+    <p>Four lessons on the mindset, the GOATS Loop, diagnosis, and deciding what to do next. Watch in order and use the book and worksheets on your own project.</p>
   </div>
-  <div class="video-grid">
-    <a class="video-card" href="https://www.youtube.com/watch?v=21K0wmY1Kmk">
-      <img src="/images/videos/before-you-build.jpg" alt="Don't build yet. Rajiv Shah raises his hand in a stop gesture." loading="lazy">
-      <strong>Before You Build an AI Project, Answer These 3 Questions</strong>
-      <span>Test the decision, the approach, and the evidence before you commit to the build.</span>
-    </a>
-    <a class="video-card" href="https://www.youtube.com/watch?v=6fu_vJrGmyc">
-      <img src="/images/videos/wrong-signal.jpg" alt="Wrong signal. Strong evaluation results conflict with a declining real-world signal." loading="lazy">
-      <strong>Your AI Evals Passed. Your Project Can Still Fail.</strong>
-      <span>Good model metrics don't tell you whether the project is helping users.</span>
-    </a>
-    <a class="video-card" href="https://www.youtube.com/watch?v=hVaXOHgKTHA">
-      <img src="/images/videos/never-says-no.jpg" alt="Never says no. Rajiv Shah questions a stream of approval messages." loading="lazy">
-      <strong>ChatGPT Loves Your AI Idea. That's the Problem.</strong>
-      <span>The same project run through ChatGPT and through a framing skill built to ask what the chatbot skips.</span>
-    </a>
+  <LessonVideos />
+  <div class="af-btn-row">
+    <a class="af-btn af-btn--primary" href="https://www.youtube.com/playlist?list=PLfqKKLgZ_dyA">Watch the series on YouTube</a>
+    <a class="af-btn af-btn--ghost" href="/talks">More talks and videos</a>
   </div>
-  <p><a class="af-more" href="/talks">All talks →</a></p>
 </section>
 
 <section class="af-section">

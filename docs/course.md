@@ -5,6 +5,10 @@ description: "Bring your AI project to a live four-week course. Learn the GOATS 
 
 # Teaching
 
+## Watch the four lessons free
+
+The recorded AI Problem Framing lessons are now [free on YouTube](/talks#ai-problem-framing-four-free-lessons). Start with the mindset, work through the GOATS Loop, diagnose a running system, and decide whether to tune, pivot, or stop. Use the [book](/book) and [worksheets](/resources) alongside the videos.
+
 ## The Maven cohort
 
 **AI Problem Framing for AI Practitioners.** This is for the practitioner who has built enough AI to be frustrated by it: the approach that turned out wrong, the results that underwhelmed, the sense that the next one could go better. The course runs four weeks. You bring a real project, and each week you run it through the frameworks in a live session where we work through it together.

@@ -435,6 +435,21 @@ body {
 }
 
 /* ---------- Home ---------- */
+.lesson-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.vp-doc .video-card .lesson-meta,
+.af-home .video-card .lesson-meta {
+  padding: 0.9rem 1rem 0;
+  color: var(--af-rust);
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.75rem;
+}
+
+.lesson-grid .video-card strong {
+  padding-top: 0.35rem;
+}
 
 .af-home {
   max-width: 1160px;
